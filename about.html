@@ -1,0 +1,129 @@
+<!-- The DOCTYPE line tells the browser "this is a modern HTML5 page" It is not a tag that shows anything. Without it , the browser may guess and draw the page the old-fashion way. -->
+<!doctype html>
+
+
+<!-- A Tag is a label in angle brackets that tells the browser what something is. The html tag is the big box that holds the whole page. "Lang=en" is a attribute (extra info inside a tag) that says the page is in english , which helps readers pronounce words correctly. -->
+<html lang="en">
+  <!-- The "HEAD" is the behind the scenes part of the page . Nothing in here shows up on the page itself. It holds settings, the tab title, and the link to our CSS file. -->
+
+  <head>
+    <!-- meta means information about the page" charset=UTF-8 tells the browser which alphabet to use, so letters, symbols like the copyright sign, and emojis displays correctly of the strange boxes -->
+    <meta charset="UTF-8" />
+
+    <!-- the viewport is the visible area of the screen. This line tells phones: "make the page as wide as your screen and do not zoom out. without it phones show a tiny shrunk down desktop page"-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- the title is the text on the browser tab and in bookmarks . Its does NOT appear on the page itself. the opening tag (<title>) starts it, and the closing tag (</title>)ends it-->
+    <title>About | Liberty Out Door Living</title>
+
+    <!-- Links connects another fle to this page. rel="stylesheet" says "this file is a stylesheet, meaning css ( the file that holds colors, sizes and layout). href="styles.css is the files name. Because it has not folder in front, the browser looks right next to this HTML file-->
+    <link rel="stylesheet" href="styles.css" /></head
+  ><!-- end of the head information> everything after this is the visible page-->
+  <!-- The "BODY" holds everything the visitor actually sees: words pictures , links and form . Only one body per page -->
+  <body>
+    <!-- header is a semantic tag. Semantic means " the tag name describes what is holds or the meaning / intent." header holds the top part of the page : the Logo and menu Class="site header" is a name tag we invent so CSS can find this exact box and style it. -->
+    <!-- inline styling: <header style="color: red";></header>-->
+    <header class="site-header">
+      <!-- the a tag ( short for anchor) makes a link, something you click to go somewhere. href is the address it goes to; here it is out Home page file. The words between the tags are what the visitors clicks. class="logo" lets the CSS make it look like a logo-->
+
+      <a href="index.html" class="logo"> Liberty Outdoor Living</a>
+      <!-- nav stands for navigation . it is a semantic tag that tells the browser anf screen readers "this is the main menu of the site"-->
+      <nav>
+        <!-- ul means " unordered list , a list with bullet points where the order does not matter. Menus are really just a list of links, so we us ul. CSS will later hide the bullets ans lay the links side by side"-->
+        <ul class="nav-links">
+          <!-- li means list items, one bullets in the list. Every list must live inside a ul(or ol) inside thus li is a link to index.html. class="active" marks the page we are on right now, so CSS can highlight it.-->
+
+          <li><a href="index.html">home</a></li>
+          <!-- Another list item holding a link to about.html we have not built tht page yet  -->
+          <li><a href="about.html" class="active"> about</a></li>
+          <li><a href="contact.html">contact</a></li>
+        </ul>
+        <!-- end of unordered list -->
+      </nav>
+      <!-- end of navigation menu-->
+    </header>
+    <!-- end of top section of the page-->
+     <main>
+      <!-- Reuse the green gradient banner in the sites other page -->
+      <section class="page-banner">
+        <!-- h1 is the biggest, most important heading.There are six heading sizes, h1 to h6. Use one h1 per page; search engines and screen readers use it to learn what the page is about 
+    -->
+        <h1> About us </h1>
+        <!--
+    A paragraph. Inside it, strong marks as important ( it shows bold) and em marks words with emphasis ( it shows slanted, called italics.  They sit INSIDE the sentence, s they do not start a new line. 
+    -->
+        <p>
+          Meet the team behind Liberty Outdoor Living.
+        </p>
+        <!-- a link to the services page. class="btn" is a name tag CSS will use to make this link look like a button. Rule of thumb: a link takes you somewhere: a real button does something. 
+    -->
+    
+      <!--end of the banner-->
+      <!--
+ A new section. class="content" is a name tag we will reuse on every page for normal content areas, they all get the sma width and spacing from the ONE CSS rule
+-->
+      <section class="content"> 
+        <!-- Use article for a story that makes sneeze on it on.-->
+        
+         <article> 
+          <h2> Our story </h2>
+
+          <P> After 20 years in the Military, our founder turned a love for backyard projects into a family business</P>
+<!-- keep image and its caption together in a figure-->
+
+<figure>
+
+  <img src=" https://picsum.photos/id/999/4000/2667"  alt="pears and almond pie">
+  <!-- the caption under the picture-->
+   <figcaption> Handmade Pear and Almond Pie</figcaption>
+</figure><!-- end of figure -->
+
+<!-- A button with type="button" wont submit form . Will add click action later-->
+<button type="button" class="btn"> Call us today</button>
+</article> <!-- end of article-->
+  
+       
+      </section>
+      <!-- END of hours section 
+ -->
+<section class="price-content">
+<h2> Price Guide</h2>
+<!-- table makes row and columns. use it for data not layout-->
+ <table class="price-table">
+
+  <caption> Starting Price</caption>
+
+  <thead>
+    <tr>
+      <th> Packages  <!-- A th identifies a header cell for the data below it--></th>
+      <th>
+        Price <!-- the header labels the second column--> 
+      </th>
+    </tr> <!--end-->
+  </thead> <!--end of the table head-->
+  <tbody> 
+    <tr>
+      <!-- a td (table data) holds a data value. This one names the package-->
+       <td> Patio Starter</td>
+       <td>$899</td>
+       <tr>
+<td>
+  shade package
+</td>
+       <td> $2,499</td>
+    </tr>
+  </tbody>
+ </table>
+</section><!-- end of the price section-->
+ <!-- a section for the price table-->
+    </main>
+    <!-- the same footer as every page -->
+     <footer class="site-footer">
+      <p>&copy 2026 Liberty Out Door Living. A Veteran Veteran-owned Business</p>
+     </footer> <!-- end of footer-->
+    <!--
+  End of main content--> 
+ </body>
+</html>
+
+
